@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/bench.py
+!/test_bench.py
+!/requirements.txt
